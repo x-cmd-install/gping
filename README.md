@@ -24,16 +24,6 @@ Total: **1,853** lines of code across **30** files in the top 5 languages.
 | Markdown | 0 | 172 | 55 | 3 |
 | Text | 0 | 124 | 14 | 7 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.5 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (3/10) — Found 7/23 approved changesets -- score normalized to 3
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/orf/gping>
@@ -47,7 +37,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,762 · **Forks**: 373 · **Open issues**: 170 · **Contributors**: 61
+- **Stars**: 12,764 · **Forks**: 373 · **Open issues**: 170 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 1 | 5 | 1 | 2 | 1 |
-| last180d | 2026-06-03 | 3 | 7 | 5 | 1 | 3 | 28 |
-| 360d | 2025-12-05 | 3 | 13 | 5 | 2 | 4 | 33 |
-| last720d | 2024-12-10 | 5 | 25 | 7 | 3 | 12 | 88 |
+| 30d | 2026-11-01 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 1 | 5 | 0 | 2 | 1 |
+| last180d | 2026-06-04 | 3 | 7 | 5 | 1 | 3 | 28 |
+| 360d | 2025-12-06 | 3 | 13 | 5 | 2 | 4 | 33 |
+| last720d | 2024-12-11 | 5 | 25 | 7 | 3 | 12 | 88 |
 
 ## Release assets
 
@@ -89,4 +79,4 @@ Install metadata for gping lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:42:45Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:59:33Z._

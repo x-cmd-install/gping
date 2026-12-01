@@ -24,16 +24,6 @@ x install gping
 | Markdown | 0 | 172 | 55 | 3 |
 | Text | 0 | 124 | 14 | 7 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **4.5 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (3/10) — Found 7/23 approved changesets -- score normalized to 3
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/orf/gping>
@@ -47,7 +37,7 @@ x install gping
 
 ## 流行度
 
-- **Star**: 12,762 · **Fork**: 373 · **开放 issue**: 170 · **贡献者**: 61
+- **Star**: 12,764 · **Fork**: 373 · **开放 issue**: 170 · **贡献者**: 61
 
 ## 累计统计
 
@@ -57,12 +47,12 @@ x install gping
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 1 | 5 | 1 | 2 | 1 |
-| last180d | 2026-06-03 | 3 | 7 | 5 | 1 | 3 | 28 |
-| 360d | 2025-12-05 | 3 | 13 | 5 | 2 | 4 | 33 |
-| last720d | 2024-12-10 | 5 | 25 | 7 | 3 | 12 | 88 |
+| 30d | 2026-11-01 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 1 | 5 | 0 | 2 | 1 |
+| last180d | 2026-06-04 | 3 | 7 | 5 | 1 | 3 | 28 |
+| 360d | 2025-12-06 | 3 | 13 | 5 | 2 | 4 | 33 |
+| last720d | 2024-12-11 | 5 | 25 | 7 | 3 | 12 | 88 |
 
 ## Release 资产
 
@@ -89,4 +79,4 @@ gping 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:42:45Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:59:33Z._
