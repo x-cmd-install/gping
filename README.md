@@ -21,7 +21,7 @@ Total: **1,853** lines of code across **30** files in the top 5 languages.
 | Rust | 1,789 | 71 | 249 | 15 |
 | Toml | 52 | 21 | 9 | 4 |
 | Dockerfile | 12 | 1 | 9 | 1 |
-| Markdown | 0 | 172 | 55 | 3 |
+| Markdown | 0 | 173 | 55 | 3 |
 | Text | 0 | 124 | 14 | 7 |
 
 ## Source
@@ -32,27 +32,27 @@ Total: **1,853** lines of code across **30** files in the top 5 languages.
 ## Release
 
 - **Latest**: `gping-v1.21.0` (2026-08-31)
-- **Last commit**: 2026-09-22
+- **Last commit**: 2026-12-02
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 12,764 · **Forks**: 373 · **Open issues**: 170 · **Contributors**: 61
+- **Stars**: 12,765 · **Forks**: 373 · **Open issues**: 170 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 213 · **Open PRs**: 9 · **Closed issues**: 135 · **Open issues**: 35 · **Commits**: 768
+- **Releases**: 48 · **Merged PRs**: 214 · **Open PRs**: 9 · **Closed issues**: 135 · **Open issues**: 35 · **Commits**: 769
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 1 | 5 | 0 | 2 | 1 |
-| last180d | 2026-06-05 | 3 | 7 | 5 | 1 | 3 | 28 |
-| 360d | 2025-12-07 | 3 | 13 | 5 | 2 | 4 | 33 |
-| last720d | 2024-12-12 | 5 | 25 | 7 | 3 | 12 | 88 |
+| 30d | 2026-11-04 | 0 | 1 | 2 | 0 | 0 | 1 |
+| last60d | 2026-10-05 | 0 | 1 | 3 | 0 | 0 | 1 |
+| 90d | 2026-09-05 | 0 | 2 | 5 | 0 | 2 | 2 |
+| last180d | 2026-06-07 | 3 | 8 | 5 | 1 | 3 | 29 |
+| 360d | 2025-12-09 | 3 | 14 | 5 | 2 | 4 | 34 |
+| last720d | 2024-12-14 | 5 | 26 | 7 | 3 | 12 | 89 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for gping lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:16:43Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:52:51Z._
