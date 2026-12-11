@@ -1,25 +1,28 @@
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: homebrew
   srcname: gping
+  visiblename: gping
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Ping, but with a graph
+- repo: wakemeops
+  subrepo: terminal
   binname: gping
   visiblename: gping
-  version: 1.21.0
-  origversion: 1.21.0-1
-  status: newest
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: gping
-  visiblename: gping
-  version: 1.16.1
-  origversion: null
-  status: outdated
-  summary: Ping, but with a graph
+  version: 1.8.0
+  origversion: 1.8.0-1~ops2deb
+  status: legacy
   maintainers:
-    - christina@cafkafk.com
-  licenses:
-    - MIT
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: gping
+  visiblename: gping
+  version: 1.7.0
+  origversion: 1.7.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alpine_3_18
   subrepo: community
   srcname: gping
@@ -106,6 +109,19 @@
   version: 1.20.1
   origversion: 1.20.1-r0
   status: outdated
+  summary: Ping, but with a graph
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gping
+  binname: gping
+  visiblename: gping
+  version: 1.21.0
+  origversion: 1.21.0-r0
+  status: newest
   summary: Ping, but with a graph
   maintainers:
     - michal@polanski.me
@@ -391,13 +407,6 @@
   origversion: null
   status: newest
   summary: Ping, but with a graph
-- repo: homebrew
-  srcname: gping
-  visiblename: gping
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Ping, but with a graph
 - repo: kali_rolling
   subrepo: main
   srcname: rust-gping
@@ -412,18 +421,6 @@
     - werdahias@debian.org
   categories:
     - misc
-- repo: terra_39
-  srcname: rust-gping
-  binname: gping
-  visiblename: gping
-  version: 1.15.1
-  origversion: 1.15.1-1.fc39
-  status: legacy
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: liguros_stable
   srcname: net-analyzer/gping
   visiblename: net-analyzer/gping
@@ -493,6 +490,28 @@
   summary: Ping, but with a graph
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: gping
+  binname: gping
+  visiblename: gping
+  version: 1.21.0
+  origversion: 1.21.0-1
+  status: newest
+  summary: Ping, but with a graph
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: gping
+  visiblename: gping
+  version: 1.16.1
+  origversion: null
+  status: outdated
+  summary: Ping, but with a graph
+  maintainers:
+    - christina@cafkafk.com
+  licenses:
+    - MIT
 - repo: nix_stable_24_11
   srcname: gping
   visiblename: gping
@@ -526,12 +545,32 @@
     - christina@cafkafk.com
   licenses:
     - MIT
+- repo: scoop
+  subrepo: main
+  binname: gping
+  visiblename: gping
+  version: 1.21.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: gping
   visiblename: gping
   version: 1.20.1
   origversion: null
   status: outdated
+  summary: Ping, but with a graph
+  maintainers:
+    - christina@cafkafk.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: gping
+  visiblename: gping
+  version: 1.21.0
+  origversion: null
+  status: newest
   summary: Ping, but with a graph
   maintainers:
     - christina@cafkafk.com
@@ -588,17 +627,6 @@
     - jelonek.jonas@gmail.com
   categories:
     - net
-- repo: parabola
-  subrepo: extra
-  srcname: gping
-  binname: gping
-  visiblename: gping
-  version: 1.21.0
-  origversion: 1.21.0-1
-  status: newest
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: rust-gping
@@ -735,15 +763,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: scoop
-  subrepo: main
-  binname: gping
-  visiblename: gping
-  version: 1.21.0
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: slackbuilds
   srcname: network/gping
   visiblename: network/gping
@@ -764,186 +783,6 @@
   summary: Ping, but with a graph
   maintainers:
     - kcubeterm@github
-- repo: terra_39
-  srcname: rust-gping
-  binname: gping
-  visiblename: gping
-  version: 1.15.1
-  origversion: 1.15.1-1.fc39
-  status: legacy
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-gping
-  binname: gping-debuginfo
-  visiblename: gping-debuginfo
-  version: 1.15.1
-  origversion: 1.15.1-1.fc39
-  status: legacy
-  summary: Debug information for package gping
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-gping
-  binname: gping-debuginfo
-  visiblename: gping-debuginfo
-  version: 1.15.1
-  origversion: 1.15.1-1.fc39
-  status: legacy
-  summary: Debug information for package gping
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-gping
-  binname: rust-gping+default-devel
-  visiblename: rust-gping+default-devel
-  version: 1.15.1
-  origversion: 1.15.1-1.fc39
-  status: legacy
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-gping
-  binname: rust-gping-debugsource
-  visiblename: rust-gping-debugsource
-  version: 1.15.1
-  origversion: 1.15.1-1.fc39
-  status: legacy
-  summary: Debug sources for package rust-gping
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-gping
-  binname: rust-gping-debugsource
-  visiblename: rust-gping-debugsource
-  version: 1.15.1
-  origversion: 1.15.1-1.fc39
-  status: legacy
-  summary: Debug sources for package rust-gping
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-gping
-  binname: rust-gping-devel
-  visiblename: rust-gping-devel
-  version: 1.15.1
-  origversion: 1.15.1-1.fc39
-  status: legacy
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-gping
-  binname: gping
-  visiblename: gping
-  version: 1.18.0
-  origversion: 1.18.0-1.fc39
-  status: outdated
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-gping
-  binname: gping
-  visiblename: gping
-  version: 1.18.0
-  origversion: 1.18.0-1.fc39
-  status: outdated
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-gping
-  binname: gping-debuginfo
-  visiblename: gping-debuginfo
-  version: 1.18.0
-  origversion: 1.18.0-1.fc39
-  status: outdated
-  summary: Debug information for package gping
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-gping
-  binname: gping-debuginfo
-  visiblename: gping-debuginfo
-  version: 1.18.0
-  origversion: 1.18.0-1.fc39
-  status: outdated
-  summary: Debug information for package gping
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-gping
-  binname: rust-gping+default-devel
-  visiblename: rust-gping+default-devel
-  version: 1.18.0
-  origversion: 1.18.0-1.fc39
-  status: outdated
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-gping
-  binname: rust-gping-debugsource
-  visiblename: rust-gping-debugsource
-  version: 1.18.0
-  origversion: 1.18.0-1.fc39
-  status: outdated
-  summary: Debug sources for package rust-gping
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-gping
-  binname: rust-gping-debugsource
-  visiblename: rust-gping-debugsource
-  version: 1.18.0
-  origversion: 1.18.0-1.fc39
-  status: outdated
-  summary: Debug sources for package rust-gping
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-gping
-  binname: rust-gping-devel
-  visiblename: rust-gping-devel
-  version: 1.18.0
-  origversion: 1.18.0-1.fc39
-  status: outdated
-  summary: Ping, but with a graph
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: terra_40
   srcname: rust-gping
   binname: gping
@@ -1417,24 +1256,6 @@
   visiblename: gping
   version: 1.12.0
   origversion: 1.12.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: gping
-  visiblename: gping
-  version: 1.8.0
-  origversion: 1.8.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: gping
-  visiblename: gping
-  version: 1.7.0
-  origversion: 1.7.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
