@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,777 · **Forks**: 376 · **Open issues**: 170 · **Contributors**: 62
+- **Stars**: 12,777 · **Forks**: 377 · **Open issues**: 170 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 214 · **Open PRs**: 11 · **Closed issues**: 135 · **Open issues**: 35 · **Commits**: 769
+- **Releases**: 48 · **Merged PRs**: 214 · **Open PRs**: 12 · **Closed issues**: 135 · **Open issues**: 35 · **Commits**: 769
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-16 | 0 | 1 | 5 | 0 | 0 | 1 |
-| 90d | 2026-09-16 | 0 | 2 | 7 | 0 | 1 | 2 |
-| last180d | 2026-06-18 | 2 | 7 | 7 | 1 | 3 | 24 |
-| 360d | 2025-12-20 | 3 | 13 | 7 | 2 | 4 | 34 |
-| last720d | 2024-12-25 | 4 | 21 | 9 | 3 | 12 | 71 |
+| 30d | 2026-11-16 | 0 | 1 | 4 | 0 | 0 | 1 |
+| last60d | 2026-10-17 | 0 | 1 | 6 | 0 | 0 | 1 |
+| 90d | 2026-09-17 | 0 | 2 | 8 | 0 | 1 | 2 |
+| last180d | 2026-06-19 | 2 | 6 | 8 | 1 | 3 | 24 |
+| 360d | 2025-12-21 | 3 | 13 | 8 | 2 | 4 | 34 |
+| last720d | 2024-12-26 | 4 | 21 | 10 | 3 | 12 | 71 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for gping lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:59:43Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:53:29Z._
