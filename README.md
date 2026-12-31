@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,794 · **Forks**: 381 · **Open issues**: 170 · **Contributors**: 62
+- **Stars**: 12,795 · **Forks**: 381 · **Open issues**: 170 · **Contributors**: 62
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 1 | 6 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 1 | 9 | 0 | 0 | 1 |
-| 90d | 2026-10-01 | 0 | 1 | 9 | 0 | 0 | 1 |
-| last180d | 2026-07-03 | 1 | 5 | 11 | 1 | 3 | 18 |
-| 360d | 2026-01-04 | 3 | 12 | 11 | 2 | 4 | 33 |
-| last720d | 2025-01-09 | 4 | 21 | 13 | 3 | 12 | 71 |
+| 30d | 2026-12-01 | 0 | 1 | 6 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 1 | 9 | 0 | 0 | 1 |
+| 90d | 2026-10-02 | 0 | 1 | 9 | 0 | 0 | 1 |
+| last180d | 2026-07-04 | 1 | 5 | 11 | 1 | 3 | 18 |
+| 360d | 2026-01-05 | 3 | 12 | 11 | 2 | 4 | 33 |
+| last720d | 2025-01-10 | 4 | 21 | 13 | 3 | 12 | 71 |
 
 ## Release assets
 
@@ -80,6 +80,24 @@ Lowest-scoring checks:
 | [gping-Windows-msvc-x86_64.zip](https://github.com/orf/gping/releases/download/gping-v1.21.0/gping-Windows-msvc-x86_64.zip) | 1.1 MiB | `native/win/x64` |
 | [gping.1](https://github.com/orf/gping/releases/download/gping-v1.21.0/gping.1) | 3.2 KiB | `other` |
 
+## Distribution status
+
+Reported by **116** distros on [repology.org](https://repology.org/project/gping). **34** are ✅ on the latest upstream release, **52** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.21.0` | ✅ latest |
+| Debian 14 | `1.21.0` | ✅ latest |
+| Debian 13 | `1.19.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.20.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.16.0` | ⚠️ outdated |
+| Arch | `1.21.0` | ✅ latest |
+| Homebrew | `1.21.0` | ✅ latest |
+| Nix unstable | `1.21.0` | ✅ latest |
+| Void | `1.19.0` | ⚠️ outdated |
+| Alpine edge | `1.21.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.21.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for gping lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gping` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +107,4 @@ Install metadata for gping lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:12:34Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:07:19Z._
