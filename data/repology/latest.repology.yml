@@ -2,11 +2,56 @@
   subrepo: terminal
   binname: gping
   visiblename: gping
-  version: 1.16.1
-  origversion: 1.16.1-1~ops2deb
+  version: 1.14.0
+  origversion: 1.14.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: gping
+  visiblename: gping
+  version: 1.13.1
+  origversion: 1.13.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: pkgsrc_2026_2
+  srcname: net/gping
+  binname: gping
+  visiblename: net/gping
+  version: 1.20.1
+  origversion: null
+  status: outdated
+  summary: Ping, but with a graph
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - net
+- repo: pkgsrc_2026_3
+  srcname: net/gping
+  binname: gping
+  visiblename: net/gping
+  version: 1.21.0
+  origversion: null
+  status: newest
+  summary: Ping, but with a graph
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - net
+- repo: pkgsrc_current
+  srcname: net/gping
+  binname: gping
+  visiblename: net/gping
+  version: 1.21.0
+  origversion: null
+  status: newest
+  summary: Ping, but with a graph
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - net
 - repo: wakemeops
   subrepo: terminal
   binname: gping
@@ -16,16 +61,6 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: crux_38
-  subrepo: contrib
-  srcname: gping
-  visiblename: gping
-  version: 1.21.0
-  origversion: null
-  status: newest
-  summary: Ping, but with a graph
-  maintainers:
-    - tbier@posteo.de
 - repo: wakemeops
   subrepo: terminal
   binname: gping
@@ -44,56 +79,6 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: gping
-  visiblename: gping
-  version: 1.14.0
-  origversion: 1.14.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: gping
-  visiblename: gping
-  version: 1.13.1
-  origversion: 1.13.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: gping
-  visiblename: gping
-  version: 1.13.0
-  origversion: 1.13.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: parrot
-  subrepo: parrot/main
-  srcname: rust-gping
-  binnames:
-    - gping
-  visiblename: rust-gping
-  version: 1.19.0
-  origversion: 1.19.0-3
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - werdahias@debian.org
-  categories:
-    - misc
-- repo: wakemeops
-  subrepo: terminal
-  binname: gping
-  visiblename: gping
-  version: 1.18.0
-  origversion: 1.18.0-1~ops2deb
-  status: outdated
-  maintainers:
-    - ops2deb@upciti.com
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: rust-gping
@@ -108,16 +93,6 @@
     - werdahias@debian.org
   categories:
     - misc
-- repo: crux_37
-  subrepo: contrib
-  srcname: gping
-  visiblename: gping
-  version: 1.19.0
-  origversion: null
-  status: outdated
-  summary: Ping, but with a graph
-  maintainers:
-    - tbier@posteo.de
 - repo: alpine_3_18
   subrepo: community
   srcname: gping
@@ -349,6 +324,26 @@
   origversion: null
   status: newest
   summary: Ping, but with a graph.
+- repo: crux_37
+  subrepo: contrib
+  srcname: gping
+  visiblename: gping
+  version: 1.19.0
+  origversion: null
+  status: outdated
+  summary: Ping, but with a graph
+  maintainers:
+    - tbier@posteo.de
+- repo: crux_38
+  subrepo: contrib
+  srcname: gping
+  visiblename: gping
+  version: 1.21.0
+  origversion: null
+  status: newest
+  summary: Ping, but with a graph
+  maintainers:
+    - tbier@posteo.de
 - repo: debian_13
   subrepo: trixie/main
   srcname: rust-gping
@@ -519,18 +514,6 @@
     - ZLIB
   categories:
     - net-analyzer
-- repo: pkgsrc_2026_2
-  srcname: net/gping
-  binname: gping
-  visiblename: net/gping
-  version: 1.20.1
-  origversion: null
-  status: outdated
-  summary: Ping, but with a graph
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - net
 - repo: liguros_develop
   srcname: net-analyzer/gping
   visiblename: net-analyzer/gping
@@ -639,6 +622,15 @@
     - christina@cafkafk.com
   licenses:
     - MIT
+- repo: scoop
+  subrepo: main
+  binname: gping
+  visiblename: gping
+  version: 1.21.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: gping
   visiblename: gping
@@ -700,39 +692,32 @@
     - MIT
   categories:
     - Unspecified
-- repo: wakemeops
-  subrepo: terminal
+- repo: openwrt_24_10_x86_64
+  subrepo: packages
+  srcname: feeds/packages/net/gping
   binname: gping
   visiblename: gping
-  version: 1.17.1
-  origversion: 1.17.1-1~ops2deb
-  status: legacy
+  version: 1.18.0
+  origversion: 1.18.0-r2
+  status: outdated
   maintainers:
-    - ops2deb@upciti.com
-- repo: pkgsrc_2026_3
-  srcname: net/gping
-  binname: gping
-  visiblename: net/gping
-  version: 1.21.0
-  origversion: null
-  status: newest
-  summary: Ping, but with a graph
-  maintainers:
-    - pkgsrc-users@netbsd.org
+    - jelonek.jonas@gmail.com
   categories:
     - net
-- repo: pkgsrc_current
-  srcname: net/gping
-  binname: gping
-  visiblename: net/gping
-  version: 1.21.0
-  origversion: null
-  status: newest
-  summary: Ping, but with a graph
+- repo: parrot
+  subrepo: parrot/main
+  srcname: rust-gping
+  binnames:
+    - gping
+  visiblename: rust-gping
+  version: 1.19.0
+  origversion: 1.19.0-3
+  status: outdated
   maintainers:
-    - pkgsrc-users@netbsd.org
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - werdahias@debian.org
   categories:
-    - net
+    - misc
 - repo: pureos_landing
   subrepo: landing/main
   srcname: rust-gping
@@ -805,15 +790,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: scoop
-  subrepo: main
-  binname: gping
-  visiblename: gping
-  version: 1.21.0
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: slackbuilds
   srcname: network/gping
   visiblename: network/gping
@@ -1232,6 +1208,42 @@
     - pangolin@vivaldi.net
   licenses:
     - MIT
+- repo: wakemeops
+  subrepo: terminal
+  binname: gping
+  visiblename: gping
+  version: 1.18.0
+  origversion: 1.18.0-1~ops2deb
+  status: outdated
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: gping
+  visiblename: gping
+  version: 1.17.1
+  origversion: 1.17.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: gping
+  visiblename: gping
+  version: 1.16.1
+  origversion: 1.16.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: gping
+  visiblename: gping
+  version: 1.13.0
+  origversion: 1.13.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: wakemeops
   subrepo: terminal
   binname: gping
