@@ -21,7 +21,7 @@ Total: **1,853** lines of code across **30** files in the top 5 languages.
 | Rust | 1,789 | 71 | 249 | 15 |
 | Toml | 52 | 21 | 9 | 4 |
 | Dockerfile | 12 | 1 | 9 | 1 |
-| Markdown | 0 | 173 | 55 | 3 |
+| Markdown | 0 | 170 | 55 | 3 |
 | Text | 0 | 124 | 14 | 7 |
 
 ## OpenSSF Scorecard
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `gping-v1.21.0` (2026-08-31)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2027-01-01
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 12,795 · **Forks**: 381 · **Open issues**: 170 · **Contributors**: 62
+- **Stars**: 12,796 · **Forks**: 383 · **Open issues**: 170 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 214 · **Open PRs**: 15 · **Closed issues**: 135 · **Open issues**: 35 · **Commits**: 769
+- **Releases**: 48 · **Merged PRs**: 215 · **Open PRs**: 16 · **Closed issues**: 135 · **Open issues**: 35 · **Commits**: 770
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 1 | 9 | 0 | 0 | 1 |
-| 90d | 2026-10-03 | 0 | 1 | 9 | 0 | 0 | 1 |
-| last180d | 2026-07-05 | 1 | 5 | 11 | 1 | 3 | 18 |
-| 360d | 2026-01-06 | 3 | 12 | 11 | 2 | 4 | 33 |
-| last720d | 2025-01-11 | 4 | 21 | 13 | 3 | 12 | 71 |
+| 30d | 2026-12-03 | 0 | 1 | 7 | 0 | 0 | 1 |
+| last60d | 2026-11-03 | 0 | 2 | 10 | 0 | 0 | 2 |
+| 90d | 2026-10-04 | 0 | 2 | 10 | 0 | 0 | 2 |
+| last180d | 2026-07-06 | 1 | 6 | 12 | 1 | 3 | 19 |
+| 360d | 2026-01-07 | 3 | 13 | 12 | 2 | 4 | 34 |
+| last720d | 2025-01-12 | 4 | 22 | 14 | 3 | 12 | 72 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for gping lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:42:06Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:02:32Z._
